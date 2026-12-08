@@ -27,6 +27,9 @@ Evaluated across the full 6,513-sentence test split of `rvv-karma/English-Hingli
 ├── model.py          # Multi-head attention, positional encoding, FFN, layer norm, and encoder-decoder stack
 ├── dataset.py        # Tokenizer loading, causal/padding mask generation, and PyTorch Dataset pipeline
 ├── train.py          # Training loop, Adam optimizer, checkpoint saving/resumption, and validation loop
+├── config.py         # Hyperparameters, sequence length, and weights/tokenizer file paths
+├── inference.py      # Load the trained weights and translate English sentences to Hinglish
 ├── notebooks/        # Kaggle evaluation and 50-epoch metric visualization notebook
 ├── assets/           # Training plots and inference screenshots
 └── README.md
+```
